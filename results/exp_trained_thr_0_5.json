@@ -1,0 +1,17 @@
+{
+  "experiment": "exp_trained_thr_0_5",
+  "num_samples": 30,
+  "TP": 24,
+  "FP": 1,
+  "FN": 0,
+  "TN": 5,
+  "Precision": 0.96,
+  "Recall": 1.0,
+  "F1_Score": 0.9796,
+  "False_Positive_Rate": 0.1667,
+  "MAE_sec": 0.2008,
+  "RMSE_sec": 0.2299,
+  "Median_AE_sec": 0.125,
+  "Avg_Inference_ms": 46.81,
+  "P95_Inference_ms": 50.98
+}

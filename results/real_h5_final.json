@@ -1,0 +1,17 @@
+{
+  "experiment": "real_h5_final",
+  "num_samples": 6,
+  "TP": 5,
+  "FP": 1,
+  "FN": 0,
+  "TN": 0,
+  "Precision": 0.8333,
+  "Recall": 1.0,
+  "F1_Score": 0.9091,
+  "False_Positive_Rate": 1.0,
+  "MAE_sec": 0.182,
+  "RMSE_sec": 0.1943,
+  "Median_AE_sec": 0.13,
+  "Avg_Inference_ms": 66.57,
+  "P95_Inference_ms": 138.48
+}
