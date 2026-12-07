@@ -1,0 +1,31 @@
+{
+  "experiment": "step4_fusion_wavelet_stft_eqt",
+  "num_samples": 64,
+  "TP": 64,
+  "FP": 0,
+  "FN": 0,
+  "TN": 0,
+  "Precision": 1.0,
+  "Recall": 1.0,
+  "F1_Score": 1.0,
+  "False_Positive_Rate": null,
+  "MAE_sec": 0.0052,
+  "RMSE_sec": 0.0072,
+  "Median_AE_sec": 0.01,
+  "Avg_Inference_ms": 33.35,
+  "P95_Inference_ms": 37.19,
+  "fusion": {
+    "streams": [
+      "wavelet_db4_l3",
+      "stft_envelope_1_25hz"
+    ],
+    "gate": "conv1d_gated_residual_aligned",
+    "alpha_learned": 0.62204
+  },
+  "training": {
+    "epochs": 8,
+    "batch_size": 8,
+    "lr": 0.0003
+  },
+  "device": "cpu"
+}

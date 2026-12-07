@@ -1,0 +1,25 @@
+{
+  "experiment": "step3_wavelet_eqt_confidence",
+  "num_samples": 64,
+  "TP": 64,
+  "FP": 0,
+  "FN": 0,
+  "TN": 0,
+  "Precision": 1.0,
+  "Recall": 1.0,
+  "F1_Score": 1.0,
+  "False_Positive_Rate": null,
+  "MAE_sec": 0.0223,
+  "RMSE_sec": 0.0234,
+  "Median_AE_sec": 0.02,
+  "Avg_Inference_ms": 29.91,
+  "P95_Inference_ms": 34.45,
+  "checkpoint": "checkpoints\\wavelet_eqtransformer.pt",
+  "device": "cpu",
+  "confidence_summary": {
+    "mean": 0.75,
+    "min": 0.75,
+    "max": 0.75,
+    "median": 0.75
+  }
+}

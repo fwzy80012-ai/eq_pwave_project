@@ -1,0 +1,37 @@
+{
+  "experiment": "super_step3_noise_robustness",
+  "levels": [
+    {
+      "noise_sigma": 0.0,
+      "F1_Score": 1.0,
+      "MAE_sec": 0.0217,
+      "TP": 64,
+      "FP": 0,
+      "FN": 0
+    },
+    {
+      "noise_sigma": 0.05,
+      "F1_Score": 1.0,
+      "MAE_sec": 0.0223,
+      "TP": 64,
+      "FP": 0,
+      "FN": 0
+    },
+    {
+      "noise_sigma": 0.1,
+      "F1_Score": 1.0,
+      "MAE_sec": 0.022,
+      "TP": 64,
+      "FP": 0,
+      "FN": 0
+    },
+    {
+      "noise_sigma": 0.2,
+      "F1_Score": 1.0,
+      "MAE_sec": 0.0217,
+      "TP": 64,
+      "FP": 0,
+      "FN": 0
+    }
+  ]
+}

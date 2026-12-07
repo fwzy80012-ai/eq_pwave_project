@@ -1,0 +1,29 @@
+{
+  "experiment": "step2_wavelet_db4_eqtransformer",
+  "num_samples": 64,
+  "TP": 64,
+  "FP": 0,
+  "FN": 0,
+  "TN": 0,
+  "Precision": 1.0,
+  "Recall": 1.0,
+  "F1_Score": 1.0,
+  "False_Positive_Rate": null,
+  "MAE_sec": 0.0223,
+  "RMSE_sec": 0.0234,
+  "Median_AE_sec": 0.02,
+  "Avg_Inference_ms": 30.02,
+  "P95_Inference_ms": 35.29,
+  "denoising": {
+    "method": "wavelet_dwt",
+    "wavelet": "db4",
+    "level": 3,
+    "threshold_mode": "soft"
+  },
+  "training": {
+    "epochs": 8,
+    "batch_size": 8,
+    "lr": 0.0003
+  },
+  "device": "cpu"
+}

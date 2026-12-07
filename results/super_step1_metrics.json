@@ -1,0 +1,25 @@
+{
+  "experiment": "super_step1_joint_finetune",
+  "num_samples": 64,
+  "TP": 64,
+  "FP": 0,
+  "FN": 0,
+  "TN": 0,
+  "Precision": 1.0,
+  "Recall": 1.0,
+  "F1_Score": 1.0,
+  "False_Positive_Rate": null,
+  "MAE_sec": 0.0217,
+  "RMSE_sec": 0.0239,
+  "Median_AE_sec": 0.02,
+  "Avg_Inference_ms": 40.54,
+  "P95_Inference_ms": 48.69,
+  "super_stage": {
+    "stage": "joint_base_and_fusion_finetune",
+    "epochs": 6,
+    "base_lr": 0.0001,
+    "fusion_lr": 0.0005,
+    "alpha_learned": 0.620645
+  },
+  "device": "cpu"
+}
